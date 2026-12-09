@@ -1,0 +1,114 @@
+:root {
+  --fundo: #15111f;
+  --papel: #1e1830;
+  --linha: #3a2f57;
+  --texto: #ece8f6;
+  --suave: #b8afd0;
+  --violeta: #9b7bff;
+  --lilas: #cdb8ff;
+  --ouro: #f2c45a;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--fundo); color: var(--texto); }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 2.5rem;
+}
+
+.anel {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 5px solid var(--violeta);
+  box-shadow: inset 0 0 0 3px var(--lilas);
+  position: relative;
+  flex: none;
+}
+
+.anel::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: -5px;
+  width: 9px;
+  height: 9px;
+  background: var(--ouro);
+  transform: rotate(45deg);
+  border-radius: 1px;
+}
+
+.marca span {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+}
+
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 2.4rem 0 0.6rem;
+  color: var(--lilas);
+}
+
+p, li { color: var(--texto); }
+
+.lead { font-size: 1.15rem; color: var(--suave); }
+
+ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+
+a { color: var(--lilas); text-underline-offset: 3px; }
+a:hover { color: var(--ouro); }
+a:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; border-radius: 2px; }
+
+.idiomas {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.versao {
+  border-top: 1px solid var(--linha);
+  margin-top: 3.5rem;
+  padding-top: 0.5rem;
+}
+
+.nota {
+  background: var(--papel);
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin: 1.5rem 0;
+}
+
+footer {
+  border-top: 1px solid var(--linha);
+  margin-top: 3.5rem;
+  padding-top: 1.2rem;
+  font-size: 0.92rem;
+  color: var(--suave);
+}
